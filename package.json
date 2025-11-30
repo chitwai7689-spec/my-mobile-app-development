@@ -1,0 +1,12 @@
+{
+  "name": "my-mobile-app",
+  "version": "1.0.0",
+  "description": "My first mobile application",
+  "main": "index.js",
+  "scripts": {
+    "start": "react-native start",
+    "android": "react-native run-android"
+  },
+  "dependencies": {
+    "react-native": "0.72.0"
+  }
